@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Enroll Course - EduLearn</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f5f7fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.form-box {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 350px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+     transition: all 0.2s ease;
+}
+input:hover
+{
+    transform: scale(1.1);
+}
+select:hover
+{
+    transform: scale(1.1);
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background: #0d1b2a;
+    color: white;
+    border: none;
+    transition: all 0.2s ease;
+}
+button:hover
+{
+    transform: scale(1.1);
+    background-color: rgb(101, 156, 178);
+}
+a
+{
+    text-decoration: none;
+    text-align: center;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="form-box">
+<h2>Enroll Course</h2>
+
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Email">
+
+<select>
+<option>Select Course</option>
+<option>C Programming</option>
+<option>Web Devlopment</option>
+<option>Python</option>
+<option>Data Structure</option>
+<option>Database Management</option>
+<option>Operating System</option>
+<option>Cyber Security</option>
+<option>AI Basics</option>
+</select>
+
+<button onclick="enroll()">Enroll Now</button>
+
+<center><a href="2.html">Back to Home</a></center>
+</div>
+
+<script>
+function enroll() {
+    alert("Enrollment Successful!");
+}
+</script>
+
+</body>
+</html>

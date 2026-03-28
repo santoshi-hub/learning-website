@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    <title>EduLearn - Online Courses</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #f5f7fa;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #0d1b2a;
+            padding: 15px 50px;
+            color: white;
+            position: fixed;
+            width: 100%;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #00b4d8;
+        }
+
+        .btn {
+            background: #00b4d8;
+            padding: 8px 15px;
+            border-radius: 5px;
+        }
+
+      
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 60px;
+            background: linear-gradient(to right, #0d1b2a, #1b263b);
+            color: white;
+        }
+
+        .hero-text {
+            max-width: 500px;
+        }
+
+        .hero-text h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero-text p {
+            margin-bottom: 20px;
+        }
+
+        .hero-text button {
+            padding: 10px 20px;
+            border: none;
+            background: #00b4d8;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .hero img {
+            width: 400px;
+        }
+
+     
+        .courses {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .courses h2 {
+            margin-bottom: 30px;
+        }
+
+        .course-container {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        .card-content h3 {
+            margin-bottom: 10px;
+        }
+
+        .card-content p {
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .card-content button {
+            background: #0d1b2a;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+   
+        .about {
+            padding: 50px;
+            text-align: center;
+            background: #e9ecef;
+        }
+
+
+        .contact {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .contact input, .contact textarea {
+            width: 60%;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .contact button {
+            padding: 10px 20px;
+            background: #00b4d8;
+            border: none;
+            color: white;
+            border-radius: 5px;
+        }
+
+.about ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.about li {
+    margin: 5px 0;
+}
+  
+
+  
+        footer {
+            background: #0d1b2a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+   
+        @media(max-width: 768px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero img {
+                width: 250px;
+                margin-top: 20px;
+            }
+
+            .contact input, .contact textarea {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+<div class="navbar">
+    <div class="logo">EduLearn</div>
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="login.html" class="btn">Login</a>
+    </div>
+</div>
+
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Learn Skills That Matter</h1>
+        <p>Join thousands of students learning coding, design, and more.</p>
+        <a href="enroll.html">
+    <button class="btn">Enroll Now</button>
+</a>
+    </div>
+    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png">
+</section>
+
+
+<section id="courses" class="courses">
+    <h2>Our Courses</h2>
+
+    <div class="course-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4">
+            <div class="card-content">
+                <h3>C Programming</h3>
+                <p>Master C from basics to advanced.</p>
+                <a href="cc.html"><button>View</button></a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+            <div class="card-content">
+                <h3>Web Development</h3>
+                <p>Build real websites using HTML, CSS, JS.</p>
+                <a href="error.html"><button>View</button></a>
+            </div>
+        </div>
+
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c">
+            <div class="card-content">
+                <h3>Python</h3>
+                <p>Start coding with Python easily.</p>
+               <a href="error.html"> <button>View</button></a>
+            </div>
+        </div>
+
+        <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/1006/1006363.png">
+    <div class="card-content">
+        <h3>Web Development</h3>
+        <p>HTML, CSS, JavaScript</p>
+       <a href="error.html"> <button>View</button></a>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/2721/2721297.png">
+    <div class="card-content">
+        <h3>Data Structures</h3>
+        <p>Learn DSA Concepts</p>
+       <a href="error.html"><button>View</button></a></a>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/4248/4248443.png">
+    <div class="card-content">
+        <h3>DBMS</h3>
+        <p>Database Management</p>
+       <a href="error.html"> <button>View</button></a>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" >
+    <div class="card-content">
+        <h3>Operating System</h3>
+        <p>OS Concepts</p>
+        <a href="error.html"><button>View</button></a>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png">
+    <div class="card-content">
+        <h3>Cyber Security</h3>
+        <p>Security Basics</p>
+        <a href="error.html"><button>View</button></a>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/4712/4712027.png">
+    <div class="card-content">
+        <h3>AI Basics</h3>
+        <p>Introduction to AI</p>
+        <a href="error.html"><button>View</button></a>
+    </div>
+</div>
+
+    </div>
+</section>
+
+
+
+    <section id="about" class="about">
+    <h2 style="font-size: 35px;">About Us</h2><br><br>
+
+    <p>
+        EduLearn is a modern online learning platform designed to help students gain knowledge 
+        in an easy and interactive way. Our goal is to provide high-quality education resources 
+        including courses, study notes, video tutorials, and quizzes all in one place.
+    </p>
+<br>
+    <p>
+        We focus on practical learning by combining theory with real-world examples. Students can 
+        learn at their own pace, practice with quizzes, and improve their skills step by step.
+    </p>
+<br>
+    <p>
+        Our platform is specially designed for beginners and college students who want to build 
+        strong concepts in programming and technology. We believe that learning should be simple, 
+        accessible, and enjoyable for everyone.
+    </p>
+<br><br>
+    <h3>✨ What We Offer</h3>
+    <ul>
+        <li>✔ Structured Courses (C, Python, Web Development)</li>
+        <li>✔ Easy-to-understand Notes</li>
+        <li>✔ YouTube Video Tutorials</li>
+        <li>✔ Interactive Quizzes</li>
+        <li>✔ Student-friendly Interface</li>
+    </ul>
+<br><br>
+    <h3>🎯 Our Mission</h3>
+    <p>
+        To make learning accessible to every student by providing free and easy educational resources 
+        with a simple and user-friendly platform.
+    </p>
+
+</section>
+
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <input type="text" placeholder="Your Name"><br>
+    <input type="email" placeholder="Your Email"><br>
+    <textarea rows="4" style="resize: none;" placeholder="Message"></textarea><br>
+    <button>Send Message</button>
+</section>
+
+
+<footer>
+    <p>© 2026 EduLearn | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

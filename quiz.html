@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>C Programming Quiz</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f6f9;
+            margin: 0;
+        }
+
+        header {
+            background: #0d1b2a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .quiz-box {
+            width: 60%;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            box-shadow: 0 0 10px gray;
+            border-radius: 10px;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #0077b6;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        #result {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>C Programming Quiz</h1>
+</header>
+
+<div class="quiz-box">
+
+    <h2>1. C is a ______ language.</h2>
+    <input type="radio" name="q1"> Markup<br>
+    <input type="radio" name="q1" id="q1correct"> Programming<br>
+    <input type="radio" name="q1"> Styling<br>
+
+    <h2>2. Which symbol is used for comments?</h2>
+    <input type="radio" name="q2"> #<br>
+    <input type="radio" name="q2" id="q2correct"> /* */<br>
+    <input type="radio" name="q2"> //<br>
+
+    <h2>3. Which data type is used for integer?</h2>
+    <input type="radio" name="q3" id="q3correct"> int<br>
+    <input type="radio" name="q3"> float<br>
+    <input type="radio" name="q3"> char<br>
+
+    <h2>4. Which loop is used for iteration?</h2>
+    <input type="radio" name="q4"> if<br>
+    <input type="radio" name="q4" id="q4correct"> for<br>
+    <input type="radio" name="q4"> switch<br>
+
+    <h2>5. Which symbol ends a statement in C?</h2>
+    <input type="radio" name="q5"> :<br>
+    <input type="radio" name="q5"> ,<br>
+    <input type="radio" name="q5" id="q5correct"> ;<br>
+
+    <button onclick="checkQuiz()">Submit Quiz</button>
+
+    <p id="result"></p>
+
+</div>
+
+<script>
+function checkQuiz() {
+    let score = 0;
+
+    if(document.getElementById("q1correct").checked) score++;
+    if(document.getElementById("q2correct").checked) score++;
+    if(document.getElementById("q3correct").checked) score++;
+    if(document.getElementById("q4correct").checked) score++;
+    if(document.getElementById("q5correct").checked) score++;
+
+    let result = document.getElementById("result");
+
+    result.innerHTML = "Your Score: " + score + "/5";
+
+    if(score == 5) {
+        result.innerHTML += "<br>Excellent! 🎉";
+    } else if(score >= 3) {
+        result.innerHTML += "<br>Good Job 👍";
+    } else {
+        result.innerHTML += "<br>Keep Practicing 📚";
+    }
+}
+</script>
+
+</body>
+</html>
